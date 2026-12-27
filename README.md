@@ -1,5 +1,8 @@
 # Hi, I’m Woohyun Kwon
 
-<a href="https://simpleicons.org/?q=python" target="_blank"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white"/></a>
-<a href="https://simpleicons.org/?q=python" target="_blank"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a>
-<a href="https://simpleicons.org/?q=python" target="_blank"><img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=LaTeX&logoColor=white"/></a>
+데이터와 통계를 좋아하고, 직접 쓸 도구를 만듭니다.
+
+- 만드는 것: 기록과 학습을 돕는 개인 앱(TypeScript, Expo), 터미널 개발 도구(Go, Rust)
+- 공부하는 것: 베이즈 통계, 머신러닝, Kaggle 대회
+
+대부분의 레포는 비공개입니다.
